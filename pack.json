@@ -1,0 +1,7 @@
+{
+	"name": "Amonus - Friday Night Funkin'",
+	"description": "Amonus is a Friday Night Funkin' character drawn entirely in MS Paint in the classic But Bad style!",
+	"restart": false,
+	"runsGlobally": false,
+	"color": [255, 0, 0]
+}
